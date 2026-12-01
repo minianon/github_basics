@@ -1,12 +1,13 @@
-# Git Commands Overview
-A beginner-friendly guide to essential Git commands with clear explanations and examples.
+# Git & GitHub Basics
+
+A beginner-friendly reference for everyday Git workflows, from cloning a repository to reviewing changes and collaborating through branches.
 
 ## Git Clone
 The `git clone` command is used to download the source code from a remote repository (like GitHub, Bitbucket, or GitLab).
 
 ### Using Git Clone Command:
 ```bash
-git clone <https://url-of-the-repository>
+git clone https://github.com/OWNER/REPOSITORY.git
 ```
 When you clone a repo, the code is automatically downloaded to your local machine.
 
@@ -127,16 +128,18 @@ git reset --hard HEAD~1
 ```
 ⚠️ Be careful: `--hard` removes changes permanently.
 
-## Sponsor
+## Practice workflow
 
-If you find this helpful, consider supporting me:
-
+Create a disposable practice repository. Clone it, create a new branch, make a small change, inspect it using `git diff`, commit it, and push the branch. Avoid destructive commands on repositories containing work you need to keep.
 
 ## License
-- This project is licensed under the [MIT License](LICENSE).
 
-## Contact
+See [LICENSE](LICENSE).
 
-**Find me everywhere →** [link.minianon.in/tusharbhardwaj](https://link.minianon.in/tusharbhardwaj)
+## About the maintainer
 
-If my work helps you, you can support it on [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon).
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
+
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
+
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
